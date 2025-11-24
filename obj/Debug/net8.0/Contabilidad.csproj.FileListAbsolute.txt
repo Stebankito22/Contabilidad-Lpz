@@ -1,0 +1,8 @@
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.csproj.AssemblyReference.cache
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.GeneratedMSBuildEditorConfig.editorconfig
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.AssemblyInfoInputs.cache
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.AssemblyInfo.cs
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.csproj.CoreCompileInputs.cache
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.MvcApplicationPartsAssemblyInfo.cs
+E:\JOEL\pROYECTOS 2025\Contabilidad\Contabilidad\obj\Debug\net8.0\Contabilidad.MvcApplicationPartsAssemblyInfo.cache
